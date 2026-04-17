@@ -1,0 +1,34 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# --- Datos (Crucial para análisis) ---
+# Ignorar todos los archivos de Excel
+*.xlsx
+*.xls
+*.csv
+*.csv.gz
+
+# Si quieres subir un Excel específico (ej: una plantilla), 
+# descomenta la siguiente línea y cambia el nombre:
+# !mi_plantilla.xlsx
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# --- IDEs y Sistema ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Logs y Salidas ---
+*.log
+output/
+reports/
